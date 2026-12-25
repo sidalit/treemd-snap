@@ -9,18 +9,18 @@ description: |
   diagrams. A jq-like query language extracts headings, links, code blocks and
   other elements for scripts.
 
-  **Examples**
+  **Getting started**
+
+  Open a document, extract its second-level headings or read a page from a
+  URL:
 
      treemd README.md
      treemd -q '.h2' README.md
      treemd https://example.com/guide.md
 
-  **File access**
+  **Access**
 
-  treemd can open documents in your home directory and from URLs. To also open
-  documents on USB drives and other removable media (/media, /mnt), run:
-
-     sudo snap connect treemd:removable-media
+  treemd can open documents in your home directory and from URLs.
 license: MIT
 grade: stable
 confinement: strict
